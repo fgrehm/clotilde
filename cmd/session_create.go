@@ -172,9 +172,6 @@ func createSession(params SessionCreateParams) (*SessionCreateResult, error) {
 		settings.Model = params.Model
 	}
 
-	// Normalize model shorthand (e.g. "opus" -> "opus[1m]")
-	settings.Model = normalizeModel(settings.Model)
-
 	if params.EffortLevel != "" {
 		settings.EffortLevel = params.EffortLevel
 	}

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Dropped `opus` -> `opus[1m]` normalization**: Claude Code now defaults `opus` to the 1M context window on Max, Team, and Enterprise plans, so the explicit `[1m]` suffix is no longer needed. Plain `opus` now passes through unchanged. Users on plans without the 1M default can still pass `opus[1m]` explicitly.
+
 ## [0.12.0] - 2026-04-08
 
 ### Added
