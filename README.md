@@ -2,6 +2,26 @@
 
 A power-user companion for Claude Code.
 
+> [!WARNING]
+> #### This Project is Archived
+>
+> Clotilde is no longer maintained. When it started, Claude Code had no way to name, resume, or fork sessions by a human-friendly handle, so a wrapper earned its keep. Claude Code has since absorbed that core, and dedicated tools now cover the rest better than Clotilde did. There is no longer a good reason to run it.
+>
+> **Use these instead:**
+>
+> | What you used Clotilde for | Use this now |
+> |---|---|
+> | Named sessions, resume by name, forking | Native Claude Code: `claude -n <name>`, `claude --resume <name>`, `--fork-session` / `/branch` |
+> | Config profiles (accounts, providers, model, permissions, `CLAUDE.md`, MCP) | [foxj77/claudectx](https://github.com/foxj77/claudectx) |
+> | Persistent context / memory across conversations | [dchu917/ctx](https://github.com/dchu917/ctx) |
+> | Export a session to readable/shareable HTML | [simonw/claude-code-transcripts](https://github.com/simonw/claude-code-transcripts), [daaain/claude-code-log](https://github.com/daaain/claude-code-log) |
+>
+> The one thing without a drop-in replacement is incognito sessions (an interactive session whose transcript auto-deletes on exit). `claude --no-session-persistence` is the closest, but it only works in non-interactive `--print` mode.
+>
+> Thanks to everyone who tried it. The code stays up for reference.
+> 
+---
+
 ## Why?
 
 Claude Code has gotten better at session management: `-n` names sessions, `/branch` creates forks, and `/resume` shows a picker. But daily use still has friction:
